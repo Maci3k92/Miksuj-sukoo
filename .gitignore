@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+*.apk
+*.ap_
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# OS files
+.DS_Store
+*.swp
+*.swo
+
+# Build outputs
+*.dex
+*.jar
+*.class
+*.aar
